@@ -1,4 +1,4 @@
-#  Aufgabe 1a -Elasticsearch Cheat Sheet
+# Aufgabe 1a -Elasticsearch Cheat Sheet
 
 ### Single document APIs
 ```http
