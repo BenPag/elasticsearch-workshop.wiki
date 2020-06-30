@@ -33,6 +33,20 @@ POST /persons/_bulk
 { "delete" : { "_id" : "2" } }
 { "update" : { "_id" : "1" } }
 { "doc" : { "firstname" : "Lukas" } }
+
+GET /_mget
+{
+    "docs" : [
+        {
+            "_index" : "twitter",
+            "_id" : "1"
+        },
+        {
+            "_index" : "twitter",
+            "_id" : "2"
+        }
+    ]
+}
 ```
 
 #### Hilfreiche Links
