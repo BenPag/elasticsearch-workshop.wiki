@@ -51,3 +51,4 @@ GET /_mget
 
 #### Hilfreiche Links
 * [Elasticsearch: Bulk API](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-bulk.html)
+* [Elasticsearch: Mget API](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-multi-get.html)
