@@ -13,6 +13,12 @@ POST /foo/_doc
   "lastName": "Mustermann"
 }
 ```
+
+### Index APIs 
+
+    GET /<index_name>
+    GET /foo
+
 #### Hilfreiche Links
 * [Elasticsearch: Index API](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html)
 * [Elasticsearch: Index API Example](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started-index.html#getting-started-index)
